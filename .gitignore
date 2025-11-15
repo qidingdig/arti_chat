@@ -1,0 +1,23 @@
+﻿# 构建产物
+build/
+dist/
+*.exe
+*.pkg
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
